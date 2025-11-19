@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  height: 100%;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+  background: url(forest\ conservstion\ pic.jpg) no-repeat center center/cover;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #031808;
+}
+
+header {
+  background: rgba(34, 139, 34, 0.85);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  background: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  padding: 12px 0;
+  backdrop-filter: blur(6px);
+}
+
+nav a {
+  color: rgb(5, 26, 5);
+  text-decoration: none;
+  margin: 0 60px;
+  font-weight: 600;
+    font-size: 20px;
+}
+
+nav a:hover {
+  color: #1d880d;
+  text-decoration: underline;
+}
+
+.body-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin: 60px 20px;
+  flex-wrap: wrap;
+}
+
+.image {
+  width: 500px;
+  height: 400px;
+  border-radius: 15px;
+}
+
+.login-section {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 30px 40px;
+  width: 350px;
+}
+
+.login-section h2 {
+  text-align: center;
+  color: #043a04;
+  margin-bottom: 25px;
+}
+
+.login-section label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.login-section input,
+.login-section textarea {
+  width: 100%;
+  padding: 10px 15px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.login-section button {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: rgb(31, 177, 31);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-section button:hover {
+  background: rgb(97, 152, 15)
+}
+
+footer {
+  background: rgba(34, 139, 34, 0.85);
+  color: white;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer1 {
+  padding: 15px 0;
+  font-size: 18px;
+}
+
+.footer1 .highlight {
+  color: gold;
+}
+
+.footer2 {
+  background: rgba(0, 80, 0, 0.9);
+  padding: 10px;
+  font-size: 24px;
+}
+
+.footer2 a {
+  color: white;
+  margin: 0 15px;
+}
